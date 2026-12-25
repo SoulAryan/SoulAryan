@@ -1,10 +1,5 @@
 ## Hi there 👋
 
-<!--
-**SoulAryan/SoulAryan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
 🎮 I’m an aspiring Game Developer.
 
 🎓 I’m currently pursuing B.Tech in Data Science.
@@ -18,4 +13,3 @@ Here are some ideas to get you started:
 💼 I’m looking for game development internship opportunities.
 
 ⚡ Fun fact: I love exploring game mechanics and virtual worlds!
--->
